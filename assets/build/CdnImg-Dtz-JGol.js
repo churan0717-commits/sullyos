@@ -1,0 +1,1 @@
+import{cl as m,av as u}from"./vendor-react-DyEWdkUB.js";import{dJ as f,lb as x}from"./main-NVWLR11k.js";const l=({path:s,src:e,onError:t,...a})=>{const r=m.useMemo(()=>s?f(s):e?x(e):[],[s,e]),[i,o]=m.useState(0);return m.useEffect(()=>{o(0)},[r[0]]),u.jsx("img",{src:r[i]??void 0,...a,onError:n=>{i<r.length-1?o(i+1):t==null||t(n)}})};export{l as C};
